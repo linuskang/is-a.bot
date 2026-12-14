@@ -10,7 +10,7 @@
     "MX": [
       {
         "target": "isaac.mx.cloudflare.net",
-        "priority": 13,
+        "priority": 13
       },
       {
         "target": "linda.mx.cloudflare.net",
